@@ -16,9 +16,9 @@ With the internet maturing day by day, threats are increasing and cyber criminal
 
 Towards this end, NCDRC is carrying out extensive awareness, training and education campaigns, so that the public are made aware of the dangers of the internet, and how they should be careful and avoid falling into cyber traps.
 
-Some of the major that are under focus are,
+## Some of the major that are under focus are,
 
-Cyber Hacking:
+### Cyber Hacking:
 Computer hacking is when someone alters the intent of the creator.
 
 ### Cyber Fraud:
