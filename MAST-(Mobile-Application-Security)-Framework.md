@@ -7,8 +7,8 @@ Our nation is facing huge threats from various countries in cyber-attacks and in
 Today Cyber Security is a daunting National Security Problem, and we're applying decades of expertise to the task. As the most networked nation on earth, the India is extremely vulnerable. To keep systems safe and foil attacks, National Cyber Safety and Security Standards develops protective technologies, conduct threat assessments, and analyses Government, Military, and Civilian computer networks.
 ##OUR STRENGTH
 NCDRC comprises    
-1. 4 research centres 
-1. 68 resource centres 
-1. 300  cyber security research scholars under the  NCDRC banner 
+* 4 research centers 
+* 68 resource centers 
+* 300  cyber security research scholars under the  NCDRC banner 
 ## PROBLEM DESCRIPTION
-	 Enterprises are expeditiously adapting to automated mobile security testing framework tool that are widely available in the online market.We would like to improve the quality of manual security test  based on the open source resource that is available and also would like to create transparency in the mobile application security test. With the help of research capabilities NCDRC coming up with New Mobile App Security testing framework in the name of **MAST(Mobile of Security Test)** Framework. 
+	 Enterprises are expeditiously adapting to automated mobile security testing framework tool that are widely available in the online market.We would like to improve the quality of manual security test  based on the open source resource that is available and also would like to create transparency in the mobile application security test. With the help of research capabilities NCDRC coming up with New Mobile App Security testing framework in the name of MAST(Mobile of Security Test) Framework. 
